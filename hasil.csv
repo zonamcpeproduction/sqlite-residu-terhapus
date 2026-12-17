@@ -1,0 +1,8 @@
+kode,journal_mode,secure_delete,tahap,baris_tersisa,ketemu_di_db,ketemu_di_wal,recovery_rate_%,ukuran_db,ukuran_wal
+A,DELETE,OFF,-,80,20,0,100.0,8192,0
+B,DELETE,ON,-,80,0,0,0.0,8192,0
+C,DELETE,OFF,vacuum,80,0,0,0.0,8192,0
+D,WAL,OFF,sebelum_checkpoint,80,0,20,100.0,4096,16512
+E,WAL,OFF,checkpoint,80,20,0,100.0,8192,0
+F,WAL,ON,sebelum_checkpoint,80,0,20,100.0,4096,16512
+G,WAL,ON,checkpoint,80,0,0,0.0,8192,0
